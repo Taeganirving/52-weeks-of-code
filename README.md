@@ -1,6 +1,6 @@
 # 52 Weeks of Code
 
-One computer science concept a week for 52 weeks in 2027. Coding reps Monday, Wednesday, and Friday. Interview practice every Saturday.
+One computer science concept a week for 52 weeks starting Jan 4, 2027, finishing with the week 52 Saturday mock interview loop on Jan 1, 2028. Coding reps Monday, Wednesday, and Friday. Interview practice every Saturday.
 
 I am a computer science student at BYU-Idaho, graduating December 2027, aiming for entry-level software work in the Seattle area with an aviation focus. This repo is my training log: public proof that I practice consistently and get better on purpose.
 
@@ -10,6 +10,8 @@ I am a computer science student at BYU-Idaho, graduating December 2027, aiming f
 - **Wednesday:** a second problem, same concept, different language or twist.
 - **Friday:** a timed problem, interview style, no hints until the timer ends.
 - **Saturday:** interview practice. I explain the concept cold and code a variant live.
+- I commit each solution the same day I write it, so the commit history is my attendance record.
+- I use fake keys and sample data only, never real credentials or personal or employer data. See the [full rule](TEMPLATE.md#credentials-and-data).
 
 The training system is designed and run with Cerebro, my AI agent. Cerebro brings the concepts, problems, and interview questions. Every solution in this repo is written by me. When I get stuck, that gets logged too.
 
@@ -28,7 +30,7 @@ Python is my main interview language. C++ rotates in regularly because avionics 
 
 | Week | Concept | Status |
 | --- | --- | --- |
-| 1 | Hash maps | Starts Jan 4, 2027 |
+| 1 | [Hash maps](week-01-hash-maps/) | Starts Jan 4, 2027 |
 | 2 | Arrays vs linked lists | |
 | 3 | Big O in practice | |
 | 4 | Recursion and the call stack | |
